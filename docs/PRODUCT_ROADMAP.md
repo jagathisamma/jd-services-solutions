@@ -78,3 +78,31 @@ This is a point-in-time evidence record, not a live status feed. It records the 
 
 ## Business measurement baseline
 No verified enquiry, conversion, repair, revenue, margin, campaign-spend or technician-utilisation data is currently available in this repository. Do not report numeric performance until a private CRM and reconciled operating records exist. Initial weekly KPIs should be defined as: genuine enquiries by source, response time, qualified leads, jobs booked, jobs completed, revenue collected, parts/technician cost, gross margin, overdue follow-ups, and campaign spend/CPL/ROI where actual spend is entered.
+
+
+## Verified delivery snapshot — 2026-11-29
+
+This is a point-in-time repository and deployment record. It does not imply browser visual QA or business KPI measurements.
+
+- GitHub default branch: `main`, current SHA `0a43ab523603908369afa14227c852c67f65692c`.
+- Open pull requests: 0. Open issues: 27, based on the repository-scoped GitHub issue search at this review.
+- Latest GitHub Actions run: CI #52, completed successfully on the exact current main SHA. Its `Validate repository` job and all reported steps succeeded.
+- Render service: `jdservicessolutions`, Static Site, tracking `main`; automatic deployment is enabled for commits. The service is not suspended. Pull-request previews are disabled.
+- Latest Render deployment: `dep-dc3q24rrjlhs73eu5kh0`, state `live`, deployed commit `0a43ab523603908369afa14227c852c67f65692c`. Render's deployment record and `deploy_ended` event report success at 2026-11-26 03:02:13 UTC. No newer deployment appeared in the first page of the service's deployment history.
+- The current branch metadata reports `main.protected = false`; required status-check enforcement is `off`, with no required contexts. The repository rulesets endpoint returned an empty list. Issue #47 remains open; the available GitHub connector does not provide branch-protection/ruleset write access.
+- The public runtime remains a static site. No Admin app, authenticated private API, persistent CRM, repair-job ledger, inventory ledger or accounting dataset is present in the reviewed roadmap/runtime. Issues #4, #5, #7, #8, #17–#25 and #30–#31 remain planned/open work; do not represent these capabilities as operational.
+- The public website currently hands customers off to Call/WhatsApp. Source-level smoke tests protect public contact links, sections, anchors and local assets; they do not measure actual enquiries, bookings or revenue.
+- Browser QA for this review: `NOT_RUN`. No Android owner-device recording or remote-debugging evidence was supplied. Issue #28 remains open and no root cause is confirmed. A successful static deployment is not visual QA.
+
+## Recommended execution order — refreshed 2026-11-29
+
+1. **#47 — repository governance:** have an owner-admin enable and verify PR-required protection, the `Validate repository` check, force-push blocking and branch-deletion blocking. Do not mark complete until effective settings are read back.
+2. **#28 — production reliability:** collect Android Chrome normal/Incognito evidence and isolate the reported blue/black rendering before making speculative production changes.
+3. **#30 — Admin shell:** after the production acceptance dependency is satisfied, build the focused responsive UI-only shell with synthetic placeholders and no production operational route.
+4. **#4 and #31 — secure runtime decision and authentication:** select a private persistent runtime only after owner-approved cost/security review; implement server-side sessions, not client-side password checks.
+5. **#17/#18/#25/#19 then #5/#7/#6/#21/#8:** private schemas, crash-safe storage, backup/recovery, authenticated API, enquiry CRM, job/technician workflows, inventory and finance.
+6. **#10/#22/#9/#15/#23:** owner CMS, campaign landing pages and UTM attribution, feedback and consented communications after the private data boundary is operational.
+
+## Measurement baseline
+
+No verified private CRM, service, campaign-spend or reconciled finance records were available in this review. Do not publish numeric enquiries, conversion, revenue, margin, stock, technician-utilisation or campaign ROI values until those records exist and are reconciled.
